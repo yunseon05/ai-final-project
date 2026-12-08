@@ -138,6 +138,7 @@ def main():
         " · ".join("%s %d" % (k, v) for k, v in 버림.items())))
 
     분석하고_출력하기(남김, 설정)
+    내보내기(남김)
     
 
 if __name__ == "__main__":
